@@ -1,0 +1,115 @@
+[
+  {
+    "voter_id": 9,
+    "name": "Abdul Momen",
+    "age": 24,
+    "has_voted": true,
+    "voted_for": 1,
+    "vote_date": "2025-09-15 19:59:08"
+  },
+  {
+    "voter_id": 16,
+    "name": "AM",
+    "age": 18,
+    "has_voted": false
+  },
+  {
+    "voter_id": 18,
+    "name": "AM",
+    "age": 20,
+    "has_voted": false
+  },
+  {
+    "voter_id": 21,
+    "name": "AMH",
+    "age": 18,
+    "has_voted": false
+  },
+  {
+    "voter_id": 24,
+    "name": "BH",
+    "age": 18,
+    "has_voted": false
+  },
+  {
+    "voter_id": 27,
+    "name": "sss",
+    "age": 18,
+    "has_voted": false
+  },
+  {
+    "voter_id": 28,
+    "name": "sss",
+    "age": 18,
+    "has_voted": true
+  },
+  {
+    "voter_id": 29,
+    "name": "sss",
+    "age": 18,
+    "has_voted": true
+  },
+  {
+    "voter_id": 30,
+    "name": "sss",
+    "age": 18,
+    "has_voted": true
+  },
+  {
+    "voter_id": 31,
+    "name": "sss",
+    "age": 18,
+    "has_voted": false
+  },
+  {
+    "voter_id": 34,
+    "name": "AM",
+    "age": 18,
+    "has_voted": false
+  },
+  {
+    "voter_id": 37,
+    "name": "ab",
+    "age": 18,
+    "has_voted": false
+  },
+  {
+    "voter_id": 44,
+    "name": "jjj",
+    "age": 19,
+    "registration_date": "2025-09-15 20:08:23"
+  },
+  {
+    "voter_id": 45,
+    "name": "",
+    "age": 18,
+    "registration_date": "2025-09-15 20:21:39"
+  },
+  {
+    "voter_id": 46,
+    "name": "",
+    "age": 18,
+    "registration_date": "2025-09-15 20:21:40"
+  },
+  {
+    "voter_id": 47,
+    "name": "AV",
+    "age": 18,
+    "registration_date": "2025-09-15 20:21:47"
+  },
+  {
+    "voter_id": 48,
+    "name": "Momen",
+    "age": 36,
+    "registration_date": "2025-09-15 20:30:10",
+    "has_voted": true
+  },
+  {
+    "voter_id": 49,
+    "name": "Tithi",
+    "age": 18,
+    "registration_date": "2025-09-15 21:02:32",
+    "last_updated": "2025-09-15 21:02:57",
+    "has_voted": true
+  }
+]

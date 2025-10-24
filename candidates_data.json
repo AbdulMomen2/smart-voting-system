@@ -1,0 +1,22 @@
+[
+  {
+    "candidate_id": 1,
+    "name": "JOE DEN",
+    "party": "AB Party",
+    "votes": 1
+  },
+  {
+    "candidate_id": 2,
+    "name": "AWML",
+    "party": "AWML",
+    "votes": 0,
+    "registration_date": "2025-09-15 20:30:45"
+  },
+  {
+    "candidate_id": 3,
+    "name": "Suvo",
+    "party": "RED",
+    "votes": 0,
+    "registration_date": "2025-09-15 21:03:26"
+  }
+]
